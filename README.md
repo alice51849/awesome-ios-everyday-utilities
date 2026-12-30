@@ -54,6 +54,7 @@ A curated list of useful iPhone apps for everyday life: time, money, focus, note
 - [one sec](https://apps.apple.com/app/id1532875441) - Adds friction before opening distracting apps.
 - [Opal](https://apps.apple.com/app/id1497465230) - Screen-time blocker for focus sessions and app limits.
 - [Freedom](https://apps.apple.com/app/id1269788228) - Cross-device website and app blocker for distraction reduction.
+- [PurposeGate](https://apps.apple.com/app/id6835617173) - Puts a short pause and a question in front of the apps you choose, during the hours you choose.
 - [LockHour Pro](https://apps.apple.com/app/id6780107485) ([Google Play](https://play.google.com/store/apps/details?id=com.focuslockpro.app)) - Lumi Studio screen-time utility for intentional phone-use boundaries. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lockhour.html)
 
 ## Sleep & Sound
